@@ -47,3 +47,7 @@ Le script est réglé sur le gabarit des PDF Epitech. Un PDF d'une autre source 
 ```sh
 bash uninstall.sh
 ```
+
+## Licence
+
+[MIT](LICENSE) : tu peux utiliser, modifier et redistribuer ce code librement, en gardant la mention de licence.
