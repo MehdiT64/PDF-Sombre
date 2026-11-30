@@ -11,8 +11,8 @@ Transforme un sujet ou un bootstrap Epitech en PDF **mode sombre**, pour ne plus
 Linux avec GNOME (Ubuntu 24.04 ou plus, Fedora 39 ou plus) :
 
 ```sh
-git clone https://github.com/MehdiT64/pdf-sombre.git
-cd pdf-sombre
+git clone https://github.com/MehdiT64/PDF-Sombre.git
+cd PDF-Sombre
 bash install.sh
 ```
 
